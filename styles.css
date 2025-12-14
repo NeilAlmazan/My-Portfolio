@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+a {
+    color: blue;
+}
+
+.dark-mode a {
+    color: lightblue;
+}
+
+button {
+    padding: 5px 10px;
+    margin: 5px 0;
+    cursor: pointer;
+}
+
+input, textarea {
+    width: 90%;
+}
